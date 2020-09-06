@@ -60,13 +60,67 @@ add `bcm2835_v4l2` to end of file
 sudo reboot
 ls -l /dev/video*
 ```
-should see /dev/video0 source listed
+should see `/dev/video0` source listed
 
+* create a hidden folder in home directory
+```
+mkdir ~/.motion
+```
+* copy the original `motion.conf` file to your new `.motion` directory
+```
+cp /etc/motion/motion.conf ~/.motion/motion.conf
+```
+* create a directory for jpegs
+```
+mkdir ~/motion
+chmod 777 ~/motion
+```
+* configure motion
+```
+sudo nano ~/.motion/motion.conf
+```
+and edit file
+  1. change logfile to /home/pi/.motion/motion.log
+  2. ffmpeg_output_movies off
+  3. Set locate_motion_mode to ‘preview’
+  4. Set locate_motion_style to ‘redbox’
+  5. Set text_changes to 'on'
+  6. Set target_dir to /home/pi/motion
+  7. Set stream_localhost to off
+  8. Set webcontrol_localhost off
+  A. event_gap 10
+  B. output_pictures center
+  C. quality 10
+  D. width 640
+  E. height 480
 
+or 
 
+copy modified `motion.conf` from this repository
 
-
-
+* verify motion will start
+```
+motion -c ~/.motion/motion.conf
+```
+* create share drive with [Samba/CIFS](https://www.raspberrypi.org/documentation/remote-access/samba.md)
+```
+sudo apt update
+sudo apt install samba samba-common-bin smbclient cifs-utils
+sudo nano /etc/samba/smb.conf
+```
+At the end of the file, add the following to share the folder, giving the remote user read/write permissions:
+```
+[pi]
+    path = /home/pi
+    read only = no
+    public = yes
+    writable = yes
+```
+if nessessary change `workgroup = <your workgroup name here>`
+* to view share drive on Windows
+in the run app type `\\<IP_ADDRESS>`.  This will open file explorer for share drive.
+* adjust configuration for application
+* configure raspberry pi to start motion on power up
 
 # Links
 ## Component Documentation
