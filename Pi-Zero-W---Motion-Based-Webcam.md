@@ -120,6 +120,27 @@ if nessessary change `workgroup = <your workgroup name here>`
 * to view share drive on Windows
 in the run app type `\\<IP_ADDRESS>`.  This will open file explorer for share drive.
 ## Configure raspberry pi to start motion on power up
+* do this AFTER motion.conf.has been adjusted 
+* copy `motion.service` from `https://github.com/Motion-Project/motion/blob/master/data/motion.service.in` to `/etc/systemd/system`
+```
+sudo curl https://github.com/Motion-Project/motion/blob/master/data/motion.service.in /etc/systemd/system/motion.service
+```
+* edit `/etc/default/motion` and revise the line to indicate `start_motion_daemon=yes`
+* edit `~/.motion/motion.conf` file and specify daemon as on
+* restart raspberry pi
+```
+sudo restart
+```
+* the following commands are now available
+```
+sudo service motion start
+sudo service motion stop
+sudo service motion restart
+```
+
+
+
+
 
 # Links
 ## Component Documentation
