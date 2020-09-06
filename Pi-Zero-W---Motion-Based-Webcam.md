@@ -88,11 +88,11 @@ and edit file
   6. Set target_dir to /home/pi/motion
   7. Set stream_localhost to off
   8. Set webcontrol_localhost off
-  A. event_gap 10
-  B. output_pictures center
-  C. quality 10
-  D. width 640
-  E. height 480
+  9. event_gap 10
+  10. output_pictures center
+  11. quality 10
+  12. width 640
+  13. height 480
 
 or 
 
