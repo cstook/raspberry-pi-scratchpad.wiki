@@ -1,7 +1,6 @@
 # How To
 ## setup Raspberry Pi OS [headless](https://www.raspberrypi.org/documentation/configuration/wireless/headless.md)
 * use Raspberry Pi imager to install Raspberry Pi OS Lite (32-bit)
-* to enable ssh, add file `ssh` to boot folder
 * to enable wifi, add `wpa_supplicant.conf` to boot folder
 
 example `wpa_supplicant.conf` from raspberrypi.org:
@@ -15,11 +14,57 @@ network={
  psk="<Password for your wireless LAN>"
 }
 ```
+* to enable ssh, add file `ssh` to boot folder
 * to [enable passwordless  SSH](https://www.raspberrypi.org/documentation/remote-access/ssh/passwordless.md), in a terminal in the windows side, type the following:
 
 ```
 cat ~/.ssh/id_rsa.pub | ssh <USERNAME>@<IP-ADDRESS> 'mkdir -p ~/.ssh && cat >> ~/.ssh/authorized_keys'
 ```
+* configure router to assign fixed IP address to Pi Zero
+* to [add shortcut to windows terminal](https://discourse.julialang.org/t/windows-terminal-announcement/23929/4), edit `settings.json` to include an extra item in `"list":`
+
+```
+{
+    // pi zero w motion camera
+    "commandline": "ssh pi@<IP-ADDRESS>",
+    "name": "pi zero pi@<IP-ADDRESS>"
+}
+```
+* update everything
+
+```
+sudo apt-get update
+sudo apt-get upgrade
+```
+## Install / Configure motion
+* install motion
+
+```
+sudo apt install motion
+```
+* enable the raspberry pi camera via the configuration tool
+
+```
+sudo raspi-config
+```
+* enable Pi Camera V4L2 Kernel Module
+
+```
+sudo nano /etc/modules
+```
+
+add `bcm2835_v4l2` to end of file
+
+* verify camera
+```
+sudo reboot
+ls -l /dev/video*
+```
+should see /dev/video0 source listed
+
+
+
+
 
 
 
