@@ -1,5 +1,5 @@
 # How To
-## setup Raspberry Pi OS [headless](https://www.raspberrypi.org/documentation/configuration/wireless/headless.md)
+## Setup Raspberry Pi OS [headless](https://www.raspberrypi.org/documentation/configuration/wireless/headless.md)
 * use Raspberry Pi imager to install Raspberry Pi OS Lite (32-bit)
 * to enable wifi, add `wpa_supplicant.conf` to boot folder
 
@@ -102,7 +102,7 @@ copy modified `motion.conf` from this repository
 ```
 motion -c ~/.motion/motion.conf
 ```
-* create share drive with [Samba/CIFS](https://www.raspberrypi.org/documentation/remote-access/samba.md)
+## Create share drive with [Samba/CIFS](https://www.raspberrypi.org/documentation/remote-access/samba.md)
 ```
 sudo apt update
 sudo apt install samba samba-common-bin smbclient cifs-utils
@@ -119,8 +119,7 @@ At the end of the file, add the following to share the folder, giving the remote
 if nessessary change `workgroup = <your workgroup name here>`
 * to view share drive on Windows
 in the run app type `\\<IP_ADDRESS>`.  This will open file explorer for share drive.
-* adjust configuration for application
-* configure raspberry pi to start motion on power up
+## Configure raspberry pi to start motion on power up
 
 # Links
 ## Component Documentation
