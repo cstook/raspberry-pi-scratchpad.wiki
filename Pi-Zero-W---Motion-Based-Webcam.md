@@ -1,12 +1,37 @@
-# links
-## component documentation
+# How To
+## setup Raspberry Pi OS [headless](https://www.raspberrypi.org/documentation/configuration/wireless/headless.md)
+* use Raspberry Pi imager to install Raspberry Pi OS Lite (32-bit)
+* to enable ssh, add file `ssh` to boot folder
+* to enable wifi, add `wpa_supplicant.conf` to boot folder
+
+example `wpa_supplicant.conf` from raspberrypi.org:
+```
+ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev
+update_config=1
+country=<Insert 2 letter ISO 3166-1 country code here>
+
+network={
+ ssid="<Name of your wireless LAN>"
+ psk="<Password for your wireless LAN>"
+}
+```
+* to [enable passwordless  SSH](https://www.raspberrypi.org/documentation/remote-access/ssh/passwordless.md), in a terminal in the windows side, type the following:
+
+```
+cat ~/.ssh/id_rsa.pub | ssh <USERNAME>@<IP-ADDRESS> 'mkdir -p ~/.ssh && cat >> ~/.ssh/authorized_keys'
+```
+
+
+
+# Links
+## Component Documentation
 [motion](https://motion-project.github.io/index.html)
 
-[raspberry pi help](https://www.raspberrypi.org/help/)
+[Raspberry Pi help](https://www.raspberrypi.org/help/)
 
 [camera module v2](https://www.raspberrypi.org/documentation/hardware/camera/)
 
-[raspberry pi hardware](https://www.raspberrypi.org/documentation/hardware/raspberrypi/README.md)
+[Raspberry Pi hardware](https://www.raspberrypi.org/documentation/hardware/raspberrypi/README.md)
 
 ## example projects
 [Cloud Cam: Internet-Connected Security Camera](https://learn.adafruit.com/cloud-cam-connected-raspberry-pi-security-camera/dropbox-sync?view=all)
