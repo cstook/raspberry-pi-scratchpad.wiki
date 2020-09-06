@@ -1,4 +1,4 @@
-# useful links
+# links
 ## component documentation
 [motion](https://motion-project.github.io/index.html)
 
