@@ -6,7 +6,7 @@
 
 [camera module v2](https://www.raspberrypi.org/documentation/hardware/camera/)
 
-[Raspberry Pi hardware](https://www.raspberrypi.org/documentation/hardware/raspberrypi/README.md)
+[raspberry pi hardware](https://www.raspberrypi.org/documentation/hardware/raspberrypi/README.md)
 
 ## example projects
 [Cloud Cam: Internet-Connected Security Camera](https://learn.adafruit.com/cloud-cam-connected-raspberry-pi-security-camera/dropbox-sync?view=all)
