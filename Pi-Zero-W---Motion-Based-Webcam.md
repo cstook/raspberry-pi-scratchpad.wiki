@@ -165,3 +165,5 @@ sudo service motion restart
 [Auto running a program after boot](https://www.raspberrypi.org/forums/viewtopic.php?p=921354#p921354)
 
 [Starting the program on power up](https://www.raspberrypi.org/forums/viewtopic.php?t=177735)
+##  motion vectors
+[blog: vectors from coarse motion estimation](https://www.raspberrypi.org/blog/vectors-from-coarse-motion-estimation/)
