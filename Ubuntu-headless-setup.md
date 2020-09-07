@@ -1,0 +1,2 @@
+# Links
+* [How to set up a Raspberry Pi with Ubuntu from almost any device, completely headless, with just WiFi.](https://medium.com/jj-innovative-results/how-to-set-up-a-raspberry-pi-with-ubuntu-from-almost-any-device-completely-headless-with-just-82fc71296cf)
