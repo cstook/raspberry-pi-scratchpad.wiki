@@ -177,3 +177,6 @@ sudo service motion restart
 
 [project: PiKrellCam - OSD Motion Detect Program ](http://billw2.github.io/pikrellcam/pikrellcam.html)
 
+[project: RPi-Cam-Web-Interface](https://elinux.org/RPi-Cam-Web-Interface)
+
+
