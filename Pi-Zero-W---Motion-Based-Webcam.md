@@ -129,7 +129,7 @@ sudo curl https://github.com/Motion-Project/motion/blob/master/data/motion.servi
 * edit `~/.motion/motion.conf` file and specify daemon as on
 * restart raspberry pi
 ```
-sudo restart
+sudo reboot
 ```
 * the following commands are now available
 ```
