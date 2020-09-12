@@ -137,6 +137,12 @@ sudo service motion start
 sudo service motion stop
 sudo service motion restart
 ```
+* start motion service and verify it worked
+```
+sudo service motion start
+systemctl | grep "motion"
+```
+
 
 * to enable on boot
 ```
