@@ -65,6 +65,7 @@ should see `/dev/video0` source listed
 * create a hidden folder in home directory
 ```
 mkdir ~/.motion
+chmod 777 ~/.motion
 ```
 * copy the original `motion.conf` file to your new `.motion` directory
 ```
