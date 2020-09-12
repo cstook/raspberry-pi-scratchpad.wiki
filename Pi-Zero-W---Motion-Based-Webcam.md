@@ -161,6 +161,8 @@ systemctl list-unit-files | grep "motion"
 
 [camera module v2](https://www.raspberrypi.org/documentation/hardware/camera/)
 
+[camera software](https://www.raspberrypi.org/documentation/raspbian/applications/camera.md)
+
 [Raspberry Pi hardware](https://www.raspberrypi.org/documentation/hardware/raspberrypi/README.md)
 
 [picamera](https://picamera.readthedocs.io/en/release-1.10/index.html)
