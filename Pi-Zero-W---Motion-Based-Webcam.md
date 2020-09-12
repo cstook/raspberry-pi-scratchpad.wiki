@@ -123,7 +123,7 @@ in the run app type `\\<IP_ADDRESS>`.  This will open file explorer for share dr
 * do this AFTER motion.conf has been adjusted 
 * copy `motion.service` from `https://github.com/Motion-Project/motion/blob/master/data/motion.service.in` to `/etc/systemd/system`
 ```
-sudo curl https://github.com/Motion-Project/motion/blob/master/data/motion.service.in -o /etc/systemd/system/motion.service
+sudo curl https://raw.githubusercontent.com/Motion-Project/motion/master/data/motion.service.in -o /etc/systemd/system/motion.service
 ```
 * edit `/etc/default/motion` and revise the line to indicate `start_motion_daemon=yes`
 * edit `~/.motion/motion.conf` file and specify daemon as on
