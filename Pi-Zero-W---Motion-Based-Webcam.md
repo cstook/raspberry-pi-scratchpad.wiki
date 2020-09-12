@@ -121,7 +121,7 @@ if nessessary change `workgroup = <your workgroup name here>`
 in the run app type `\\<IP_ADDRESS>`.  This will open file explorer for share drive.
 ## Configure raspberry pi to start motion on power up
 * do this AFTER motion.conf has been adjusted 
-* copy `motion.service` from `https://github.com/Motion-Project/motion/blob/master/data/motion.service.in` to `/etc/systemd/system`
+* copy `motion.service` from [https://github.com/Motion-Project/motion/blob/master/data/motion.service.in](https://github.com/Motion-Project/motion/blob/master/data/motion.service.in) to `/etc/systemd/system`
 ```
 sudo curl https://raw.githubusercontent.com/Motion-Project/motion/master/data/motion.service.in -o /etc/systemd/system/motion.service
 ```
