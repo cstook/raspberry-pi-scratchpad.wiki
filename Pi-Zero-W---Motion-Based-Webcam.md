@@ -126,7 +126,6 @@ in the run app type `\\<IP_ADDRESS>`.  This will open file explorer for share dr
 sudo curl https://raw.githubusercontent.com/Motion-Project/motion/master/data/motion.service.in -o /etc/systemd/system/motion.service
 ```
 * edit `/etc/default/motion` and revise the line to indicate `start_motion_daemon=yes`
-* edit `~/.motion/motion.conf` file and specify daemon as on
 * restart raspberry pi
 ```
 sudo reboot
