@@ -144,9 +144,10 @@ systemctl | grep "motion"
 ```
 
 
-* to enable on boot
+* to enable on boot and verify
 ```
 sudo systemctl enable motion
+systemctl list-unit-files | grep "motion"
 ```
 
 
