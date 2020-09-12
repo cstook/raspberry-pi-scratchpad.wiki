@@ -138,6 +138,10 @@ sudo service motion stop
 sudo service motion restart
 ```
 
+* to enable on boot
+```
+sudo systemctl enable motion
+```
 
 
 
