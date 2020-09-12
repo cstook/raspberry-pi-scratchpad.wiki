@@ -92,8 +92,9 @@ and edit file
   9. event_gap 10
   10. output_pictures center
   11. quality 10
-  12. width 640
-  13. height 480
+  12. width 3280, height 2464  # for no binning
+  13. width 1640, height 1232  # for 2x2 binning
+  14. height 480
 
 or 
 
