@@ -164,6 +164,8 @@ systemctl list-unit-files | grep "motion"
 
 [camera software](https://www.raspberrypi.org/documentation/raspbian/applications/camera.md)
 
+[Using a standard USB webcam](https://www.raspberrypi.org/documentation/usage/webcams/)
+
 [Raspberry Pi hardware](https://www.raspberrypi.org/documentation/hardware/raspberrypi/README.md)
 
 [picamera](https://picamera.readthedocs.io/en/release-1.10/index.html)
