@@ -178,6 +178,8 @@ systemctl list-unit-files | grep "motion"
 
 [How to build a Raspberry Pi security camera](https://www.techradar.com/how-to/computing/how-to-build-a-raspberry-pi-security-camera-1321441)
 
+[DIY WiFi Cam Tutorial](https://linustechtips.com/main/topic/927120-diy-wifi-cam-tutorial/)
+
 ## auto start at power up
 [How to write startup script for Systemd?](https://unix.stackexchange.com/questions/47695/how-to-write-startup-script-for-systemd)
 
@@ -185,7 +187,6 @@ systemctl list-unit-files | grep "motion"
 
 [Starting the program on power up](https://www.raspberrypi.org/forums/viewtopic.php?t=177735)
 
-[DIY WiFi Cam Tutorial](https://linustechtips.com/main/topic/927120-diy-wifi-cam-tutorial/)
 ##  motion vectors
 [blog: vectors from coarse motion estimation](https://www.raspberrypi.org/blog/vectors-from-coarse-motion-estimation/)
 
