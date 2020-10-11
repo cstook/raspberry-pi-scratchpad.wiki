@@ -170,6 +170,8 @@ systemctl list-unit-files | grep "motion"
 
 [picamera](https://picamera.readthedocs.io/en/release-1.10/index.html)
 
+[streamEye](https://github.com/ccrisan/streameye)
+
 
 ## example projects
 [Cloud Cam: Internet-Connected Security Camera](https://learn.adafruit.com/cloud-cam-connected-raspberry-pi-security-camera/dropbox-sync?view=all)
